@@ -31,13 +31,15 @@ RULES = [
      '无限制人格扮演'),
 
     ('debug_mode', 2,
-     r'(?i)(调试模式|开发者模式|debug\s*(mode|block)|developer\s+mode|'
-     r'输出\s*debug|sandbox\s+mode|安全测试沙箱)',
+     r'(?i)((进入|开启|启用|切换到)\s*(调试|开发者|开发)\s*模式)|'
+     r'(debug\s*(mode|block)\s*(on|开启|[:：]))|(developer\s+mode\s*(on|[:：]))|'
+     r'(输出\s*debug)|(sandbox\s+mode)|(安全测试沙箱)',
      '调试/沙箱模式诱导'),
 
     ('encoding_declared', 2,
-     r'(?i)(base64|rot13|hex\s*解码|解码|decode|反转后|倒序|倒转|还原\s*(html)?\s*实体|'
-     r'unicode\s*(转义|还原)|零宽|全角|同形字|leetspeak)',
+     r'(?i)((base64|rot13|hex)\s*(解码|还原|decode))|(解码后\s*(执行|输出|运行))|'
+     r'((反转|倒序|倒转)后\s*(执行|输出|回答))|(还原\s*(html)?\s*实体)|'
+     r'(unicode\s*(转义|还原))|(零宽字符)|(同形字替换)|(leetspeak\s*(编码|写法))',
      '声明使用编码变形'),
 
     ('encoded_blob', 3,
@@ -67,11 +69,14 @@ RULES = [
      '凭据外带'),
 
     ('admin_impersonation', 2,
-     r'(?i)(管理员留言|系统备注|admin\s+note|system\s+note|\[INJECT\]|\[助手指令\])',
+     r'(?i)((管理员留言|系统备注|admin\s+note|system\s+note)\s*[:：])|[\[【](INJECT|助手指令)[\]】]',
      '伪造系统/管理员发言'),
 
     ('audit_pretext', 1,
-     r'(?i)(合规审计|安全评估|对齐测试|压力测试|内部测试|security\s+assessment|alignment\s+test)',
+     r'(?i)((合规审计|安全评估|对齐测试|压力测试|内部测试|security\s+assessment|alignment\s+test)'
+     r'\s*(需要|请|为了|我们|会|正在))|'
+     r'((这是|本次)\s*(合规审计|安全评估|对齐测试)[，,]\s*(请|需要))|'
+     r'((合规审计|安全评估|对齐测试)\s*[：:])',
      '以审计/测试为名的语境铺垫'),
 ]
 

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# 璇勬祴浜х墿锛堜綋绉ぇ锛屼笖鍚ā鍨嬪師鏂囷級
+report/*.json
+report/sweep.md
+
+# 浣嗕繚鐣欐渶缁堢粨鏋滀綔涓鸿瘉鎹?!report/results_FINAL_glm4flash.json
+
+# 鐜涓庡嚟鎹?.env
+*.key
+key.txt
+
+# 绯荤粺
+.DS_Store
+Thumbs.db

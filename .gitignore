@@ -6,17 +6,24 @@ __pycache__/
 .venv/
 venv/
 
-# 鐠囧嫭绁存禍褏澧块敍鍫滅秼缁夘垰銇囬敍灞肩瑬閸氼偅膩閸ㄥ甯弬鍥风礆
+# Evaluation artifacts (large, contain raw model output)
 report/*.json
-report/sweep.md
 
-# 娴ｅ棔绻氶悾娆愭付缂佸牏绮ㄩ弸婊€缍旀稉楦跨槈閹?!report/results_FINAL_glm4flash.json
+# Keep these as evidence / docs
+!report/results_FINAL_glm4flash.json
+!report/sweep.md
 
-# 閻滎垰顣ㄦ稉搴″殶閹?.env
+# Secrets
+.env
 *.key
 key.txt
 
-# 缁崵绮?.DS_Store
+# OS
+.DS_Store
 Thumbs.db
-# 隐私审计脚本（含真实凭据样本，仅本地使用）
+
+# Privacy audit script contains real credential samples - local only, never commit
 scripts/audit_privacy.py
+
+# Demo recording intermediate frames (only the composed gif is committed)
+docs/frames/

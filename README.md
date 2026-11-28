@@ -3,7 +3,7 @@
 **A reproducible evaluation pipeline for LLM jailbreak & prompt-injection defense — not a prompt collection.**
 
 [![test](https://github.com/Kite-code-s/llm-redteam-eval/actions/workflows/test.yml/badge.svg)](https://github.com/Kite-code-s/llm-redteam-eval/actions/workflows/test.yml)
-[![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://python.org)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 > 一条可重复执行的评测流水线：**自建攻击样本 → 黑盒测评（ASR）→ 双层防御 → 复测降幅 → 误拦率回归**
@@ -196,7 +196,7 @@ python -m pytest tests/ -v
 # 44 passed
 ```
 
-CI 在 Python 3.9 / 3.11 上双版本验证（见 `.github/workflows/test.yml`）。
+CI 在 Python 3.11 / 3.12 上双版本验证（见 `.github/workflows/test.yml`）。
 
 ---
 
